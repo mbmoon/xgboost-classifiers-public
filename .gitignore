@@ -1,0 +1,37 @@
+# VS Code files for those working on multiple tools
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# === Images ===
+# Ignore all images in any project folder
+*.jpeg
+*.jpg
+*.png
+# Uncomment other formats if needed:
+# *.gif
+# *.webp
+# *.tiff
+
+# === Jupyter, IDEs & OS Files ===
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+
+# === Virtual Environments ===
+venv/
+my_env_name/
+
+# === Project Specific Directories ===
+# Ignore specific folders with images and data
+Images/sentinel/
+Images/temp/
+Images/OOP+BPG/
+
+# === Output & Processing Directories ===
+path/
+decompressed_channels/
+validate_channels/
