@@ -1,5 +1,18 @@
 # XGBoost Classifiers for Remote Sensing
 
+<p align="center">
+  <a href="https://github.com/For2natop1ua/xgboost-classifiers-public/blob/master/LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license">
+  </a>
+  <a href="https://www.python.org/downloads/">
+    <img src="https://img.shields.io/badge/python-3.13%2B-blue" alt="Python 3.13+">
+  </a>
+</p>
+
+<p align="center">
+  <b>M. A. Rybnytskyi</b> · <a href="https://dict.khai.edu/">Department of Information and Communication Technologies</a>, National Aerospace University «Kharkiv Aviation Institute»
+</p>
+
 This repository contains research and implementation of image classifiers based on feature extraction and the XGBoost algorithm, specifically tailored for remote sensing data (e.g., Sentinel-2).
 
 ## Project Overview

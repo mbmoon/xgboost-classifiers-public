@@ -1,0 +1,96 @@
+cff-version: 1.2.0
+message: >
+  If you use this software or the associated research, please cite it using
+  the metadata below. This repository supports three published/submitted works —
+  please cite the most relevant one listed under "references".
+type: software
+title: "XGBoost Classifiers for Remote Sensing: LBP, Pseudocolor and Robustness Research"
+abstract: >
+  Research codebase for pixel-wise classification of satellite (Sentinel-2)
+  imagery using combined Local Binary Pattern (LBP), pseudocolor features,
+  and XGBoost. The repository encompasses three studies: (1) a combined
+  LBP + pseudocolor + XGBoost approach for baseline classification,
+  (2) an experimental analysis of LBP configurations and XGBoost under noise
+  and compression distortions, and (3) an improved pixel-wise remote sensing
+  classification method under distortion conditions.
+authors:
+  - family-names: Rybnytskyi
+    given-names: M. A.
+    orcid: "https://orcid.org/0009-0000-1299-1604"
+    affiliation: >
+      Department of Information and Communication Technologies,
+      National Aerospace University «Kharkiv Aviation Institute»
+license: MIT
+repository-code: "https://github.com/For2natop1ua/xgboost-classifiers-public"
+date-released: "2025-01-01"
+keywords:
+  - remote sensing
+  - satellite image classification
+  - pixel-wise classification
+  - XGBoost
+  - Local Binary Patterns
+  - LBP
+  - pseudocolor features
+  - noise robustness
+  - image compression
+  - Sentinel-2
+  - BPG compression
+  - feature extraction
+
+# Primary citation — the first published work from this codebase
+preferred-citation:
+  type: article
+  title: >
+    A combined approach to pixel-wise classification of satellite images
+    based on LBP, pseudocolor features, and XGBoost
+  authors:
+    - family-names: Rybnytskyi
+      given-names: M. A.
+      orcid: "https://orcid.org/0009-0000-1299-1604"
+      affiliation: >
+        Department of Information and Communication Technologies,
+        National Aerospace University «Kharkiv Aviation Institute»
+  journal: "Radioelectronic and Computer Systems"
+  volume: 2025
+  issue: 4
+  start: 206
+  end: 219
+  year: 2025
+  month: 12
+
+# Additional publications from this same codebase
+references:
+  - type: article
+    title: >
+      Вплив конфігурацій локальних бінарних шаблонів та XGBoost на якість
+      класифікації супутникових зображень із шумом і стисненням:
+      експериментальне дослідження
+    authors:
+      - family-names: Rybnytskyi
+        given-names: M. A.
+        orcid: "https://orcid.org/0009-0000-1299-1604"
+        affiliation: >
+          Department of Information and Communication Technologies,
+          National Aerospace University «Kharkiv Aviation Institute»
+    journal: "Ukrainian Journal of Remote Sensing"
+    volume: 13
+    issue: 1
+    start: 31
+    end: 51
+    year: 2026
+    month: 3
+
+  - type: article
+    title: >
+      Удосконалення методу попіксельної класифікації даних дистанційного
+      зондування в умовах спотворень на основі комбінованих LBP-ознак
+    authors:
+      - family-names: Rybnytskyi
+        given-names: M. A.
+        orcid: "https://orcid.org/0009-0000-1299-1604"
+        affiliation: >
+          Department of Information and Communication Technologies,
+          National Aerospace University «Kharkiv Aviation Institute»
+    journal: "Aerospace Technic and Technology"
+    status: submitted
+    year: 2025
